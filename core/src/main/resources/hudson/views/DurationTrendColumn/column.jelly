@@ -1,0 +1,7 @@
+<?jelly escape-by-default='false'?>
+<j:jelly xmlns:j="jelly:core" xmlns:st="jelly:stapler">
+  <td style="text-align:left; font-weight:bold; color:${it.getMainColor(job)};"
+      tooltip="${it.getDescription(job)}">
+    ${it.getMainText(job)}
+  </td>
+</j:jelly>
